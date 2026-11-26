@@ -57,6 +57,10 @@ Settings live in `config.json` (created on first run) and can also be edited via
 - **Minutes Per Stamina** (default 1.0, range 0.1–5.0) — in-game minutes of nap per stamina point. Lower = faster recovery, higher = more punishing.
 - **Latest Wake-Up Time** (default 6:00 PM, range 7:00 AM–midnight) — latest a nap can extend to; beyond it the nap is capped with partial recovery.
 
+## AI disclosure
+
+I design my mods and test them, but I'm not a programmer: the code and these docs were written with Claude Code (Anthropic), under my direction, and checked by me in game. Nap Time contains no artwork.
+
 ## Also by this author
 
 - [**Android Consolizer**](https://www.nexusmods.com/stardewvalley/mods/41869) — Full console-style controller support for Stardew Valley on Android. Play the whole game on a gamepad.
